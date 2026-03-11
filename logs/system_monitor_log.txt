@@ -1,0 +1,8 @@
+[2026-03-09 10:18:35] vIEWED CURRENT cpu AND MEMORY USAGE
+[2026-03-09 10:18:50] Invalid PID entered for termination: 13
+[2026-03-09 10:18:59] Ïnvalid directory entered for disk inspection: 12
+[2026-03-09 10:19:12] Invalid directory entered for log scan: 3
+[2026-03-09 10:19:20] Exited Task 1 system
+[2026-03-11 09:00:26] vIEWED CURRENT cpu AND MEMORY USAGE
+[2026-03-11 09:03:04] Inspected disk usage for directory: /home/assessment
+[2026-03-11 09:04:05] Exited Task 1 system

@@ -1,0 +1,23 @@
+[2026-03-09 16:48:09] Submission accepted | Student ID: s123 | Filename: test.pdf | Status: Accepted
+[2026-03-09 16:48:33] Submission failed | Student ID: s124 | File not found: fake.pdf
+[2026-03-09 16:56:06] Login failed | Student ID: s123 | Status: Failed
+[2026-03-09 16:57:10] Login failed | Student ID: s124 | Status: Failed
+[2026-03-09 16:57:22] Login failed | Student ID: s123 | Status: Failed
+[2026-03-09 16:57:30] Suspicious login pattern | Student ID: s123 | Status: Repeated attempt within 60 seconds
+[2026-03-09 16:57:30] Login failed | Student ID: s123 | Status: Failed
+[2026-03-09 16:57:30] Account locked | Student ID: s123 | Status: Locked
+[2026-03-09 16:58:06] Login denied | Student ID: s123 | Status: Account locked
+[2026-03-09 16:58:20] Login success | Student ID: s124 | Status: Success
+[2026-03-11 09:16:55] Submission accepted | Student ID: 1001 | Filename: sample1.pdf | Status: Accepted
+[2026-03-11 09:18:16] Duplicate rejected | Student ID: 1001 | Filename: sample1.pdf
+[2026-03-11 09:19:36] Submission failed | Student ID: 1002 | File not found: /home/assessment/AOS_Assessment/fake.txt
+[2026-03-11 09:21:40] Login failed | Student ID: 2001 | Status: Failed
+[2026-03-11 09:21:50] Suspicious login pattern | Student ID: 2001 | Status: Repeated attempt within 60 seconds
+[2026-03-11 09:21:50] Login failed | Student ID: 2001 | Status: Failed
+[2026-03-11 09:22:15] Login failed | Student ID: 2002 | Status: Failed
+[2026-03-11 09:22:29] Suspicious login pattern | Student ID: 2001 | Status: Repeated attempt within 60 seconds
+[2026-03-11 09:22:29] Login failed | Student ID: 2001 | Status: Failed
+[2026-03-11 09:22:29] Account locked | Student ID: 2001 | Status: Locked
+[2026-03-11 09:23:47] Login success | Student ID: 1001 | Status: Success
+[2026-03-11 09:27:10] Duplicate rejected | Student ID: 3001 | Filename: test.pdf
+[2026-03-11 09:27:44] Duplicate rejected | Student ID: 3001 | Filename: test.pdf
